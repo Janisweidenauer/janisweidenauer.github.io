@@ -10,18 +10,22 @@
 ############################
 
 # Name of website
-title: J. Weidenauer
+title: J. Weidenauer — PCB & EMC
 
 # Your name to show in the footer
 author: Janis Weidenauer
+
+# Short tagline / SEO description
+description: PCB Design Reviews & EMC Engineering for safety-critical and EMC-sensitive hardware
 
 ###############################################
 # --- List of links in the navigation bar --- #
 ###############################################
 
 navbar-links:
-  About Me: "/about/"
+  Services: "/services/"
   Projects: "/projects/"
+  About: "/about/"
 #  Resources:
 #    - Beautiful Jekyll: "https://beautifuljekyll.com"
 #    - Learn markdown: "https://www.markdowntutorial.com/"
