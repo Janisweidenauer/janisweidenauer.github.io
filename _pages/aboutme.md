@@ -1,18 +1,27 @@
 ---
 layout: page
-title: "About me"
-subtitle: "A brief introduction to my professional journey"
+title: About
+subtitle: The engineer behind the reviews
 permalink: /about/
 ---
 
-Hello! My name is Janis, born in 1989 in Speyer. For the past 9 years, I’ve been working in hardware development with a strong focus on EMC and PCB design. During this time, I’ve had the opportunity to contribute to cutting-edge projects in industries ranging from automotive to ex-equipment for industrial automation.
+Hi, I'm Janis. I've spent nine years in hardware development, with deep specialization in PCB design and electromagnetic compatibility.
 
-### My Story
+### Background
 
-My fascination with electronics started early, but it was my hands-on experience at Kyoto University, Infineon Technologies, Pepperl+Fuchs, and ABB Stotz Kontakt that truly shaped my career. Whether I’m optimizing PCB layouts for manufacturing efficiency or contributing to IP, I thrive on solving complex problems and embracing new technologies.
+- **ABB Stotz Kontakt** — Hardware Developer for HDI multilayer PCBs in PLC products. Also oversaw external PCB design service providers, which means I know exactly what a useful review looks like from the client side.
+- **Pepperl+Fuchs SE** — PCB Layout Engineer for explosion-proof (Ex/ATEX) equipment. Cadence OrCAD/Allegro, EMC qualification, FPGA carrier boards.
+- **Infineon Technologies** — Semiconductor EMC Engineer for automotive sensor ICs. EMC and ESD characterization at silicon level — the perspective most board-level reviewers don't have.
+- **M.Sc. Electrical Engineering, KIT** — with a research stay at Kyoto University on EMC verification of integrated circuits.
 
-Outside of work, I’m always eager to learn, experiment, and share knowledge. From designing prototypes in my spare time to collaborating with cross-functional teams in professional settings, I find every challenge an opportunity to innovate.
+### Why this perspective matters
 
-### Looking Ahead
+Most PCB designers learn EMC top-down, as a set of layout rules. I learned it bottom-up, starting from how ICs themselves emit and couple. That means I look at a board with a layouter's hands and a chip designer's eyes — useful when something doesn't pass and nobody is sure why.
 
-I’m currently seeking opportunities where I can continue pushing the boundaries in high-tech development. If you’re interested in discussing potential collaborations or simply want to connect, feel free to reach out!
+### Get in touch
+
+If you have a board approaching review, a stubborn EMC issue, or an Ex/ATEX layout that needs a second pair of eyes, let's talk.
+
+[Book a 30-minute sparring call →](https://cal.com/janisweidenauer){: .btn .btn-primary} <!-- TODO: replace -->
+
+[janisweidenauer@icloud.com](mailto:janisweidenauer@icloud.com)
