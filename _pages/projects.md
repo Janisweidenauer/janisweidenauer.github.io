@@ -4,9 +4,9 @@ title: "Projects"
 permalink: /projects/
 ---
 
-# Projects & Experience
+# Selected Projects & Experience
 
-Below is an overview of my hardware, software, and development projects over the years, from my most recent professional roles to earlier personal and academic work.
+A track record of hardware work across automotive ICs, explosion-proof industrial equipment, HDI multilayer PCBs, and GNSS algorithms. The current focus is freelance PCB design reviews and EMC engineering — see [Services](/services/).
 
 ---
 
