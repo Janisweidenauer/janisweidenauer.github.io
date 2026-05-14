@@ -4,6 +4,40 @@ layout: null
 
 @import url("pygment_highlights.css");
 
+/* Self-hosted Google Fonts (variable fonts) for GDPR compliance — no third-party requests */
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('{{ "/assets/fonts/lora/Lora-VariableFont_wght.ttf" | relative_url }}') format('truetype-variations'),
+       url('{{ "/assets/fonts/lora/Lora-VariableFont_wght.ttf" | relative_url }}') format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('{{ "/assets/fonts/lora/Lora-Italic-VariableFont_wght.ttf" | relative_url }}') format('truetype-variations'),
+       url('{{ "/assets/fonts/lora/Lora-Italic-VariableFont_wght.ttf" | relative_url }}') format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('{{ "/assets/fonts/open-sans/OpenSans-VariableFont_wdth_wght.ttf" | relative_url }}') format('truetype-variations'),
+       url('{{ "/assets/fonts/open-sans/OpenSans-VariableFont_wdth_wght.ttf" | relative_url }}') format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('{{ "/assets/fonts/open-sans/OpenSans-Italic-VariableFont_wdth_wght.ttf" | relative_url }}') format('truetype-variations'),
+       url('{{ "/assets/fonts/open-sans/OpenSans-Italic-VariableFont_wdth_wght.ttf" | relative_url }}') format('truetype');
+}
+
 :root {
   /* config file CSS variables */
   --page-col: {{ site.page-col | default: "#FFFFFF" }};
